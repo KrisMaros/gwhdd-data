@@ -31,9 +31,15 @@
   "ECMWF": -26.1,
   "GFS": -40.6
  },
- "ng_front": 3.434,
- "ng_front_at": "2026-12-01T10:54:20+00:00",
+ "ng_front": 3.448,
+ "ng_front_at": "2026-12-01T12:58:21+00:00",
  "ng_contract": "NGF27",
  "cfd_roll_next": "2026-12-23",
- "finished": "2026-12-01T11:04:38.024405+00:00"
+ "finished": "2026-12-01T11:04:38.024405+00:00",
+ "last_error": {
+  "at": "2026-12-01T13:08:26.812761+00:00",
+  "errors": [
+   "odczyt pominięty, dane bez zmian: limit zapytań: https://api.open-meteo.com/v1/forecast?latitude=33.52,33.45,34.75,34.05,37.77,38"
+  ]
+ }
 }
