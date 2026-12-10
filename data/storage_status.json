@@ -1,14 +1,14 @@
 {
  "errors": [],
  "notes": [],
- "started": "2026-12-03T15:40:39.261948+00:00",
- "week_ending": "2026-11-27",
- "release_date": "2026-12-03",
+ "started": "2026-12-10T15:40:40.473467+00:00",
+ "week_ending": "2026-12-04",
+ "release_date": "2026-12-10",
  "source": "raport EIA (wngsr.json)",
- "stocks_bcf": 3834,
- "net_change_bcf": -24.0,
- "avg5_change_bcf": -40.0,
- "vs_avg5_bcf": 16.0,
- "next_release": "2026-12-10",
- "at": "2026-12-03T15:40:39.394355+00:00"
+ "stocks_bcf": 3811,
+ "net_change_bcf": -23.0,
+ "avg5_change_bcf": -96.0,
+ "vs_avg5_bcf": 73.0,
+ "next_release": "2026-12-17",
+ "at": "2026-12-10T15:40:40.538240+00:00"
 }
