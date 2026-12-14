@@ -1,0 +1,32 @@
+name: Prognoza rozszerzona EC46 (tygodnie 3–6)
+
+on:
+  schedule:
+    # zapas na wypadek, gdyby cron-job.org nie wywołał workflow; EC46 pojawia się w Open-Meteo ok. 21–22 UTC
+    - cron: '50 22 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency: gwhdd
+
+jobs:
+  ec46:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install requests
+      - run: python ec46.py
+      - name: Zapisz wyniki
+        run: |
+          git config user.name "gwhdd-bot"
+          git config user.email "gwhdd-bot@users.noreply.github.com"
+          git add data
+          git commit -m "EC46 $(date -u +%Y-%m-%dT%H:%MZ)" || echo "bez zmian"
+          git pull --rebase -X theirs || true
+          git push
