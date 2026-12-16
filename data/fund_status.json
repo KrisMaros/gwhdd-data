@@ -3,14 +3,14 @@
   "LNG: EIA NGWU nieaktualny (ostatnie wydanie: tydzień do 2026-01-21)"
  ],
  "notes": [],
- "started": "2026-12-13T03:41:04.974654+00:00",
+ "started": "2026-12-16T21:45:39.644795+00:00",
  "cot": {
-  "report_date": "2026-12-08",
-  "mm_net": -257478,
-  "mm_net_change": -6829,
-  "percentile_3y": 1,
+  "report_date": "2026-12-14",
+  "mm_net": -244942,
+  "mm_net_change": 12536,
+  "percentile_3y": 2,
   "market": "NAT GAS NYME - NEW YORK MERCANTILE EXCHANGE"
  },
  "lng_stale": "2026-01-21",
- "at": "2026-12-11T21:45:42.385567+00:00"
+ "at": "2026-12-16T21:45:40.967633+00:00"
 }
