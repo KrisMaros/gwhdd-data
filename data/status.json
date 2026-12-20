@@ -3,7 +3,7 @@
   "Henry Hub: 403 Client Error: Forbidden for url: https://www.eia.gov/dnav/ng/hist/rngwhhdD.htm"
  ],
  "notes": [],
- "started": "2026-12-20T07:00:45.621452+00:00",
+ "started": "2026-12-20T08:13:23.530405+00:00",
  "weights": "v2 (EIA 2025, 64 punktów)",
  "demand": {
   "base_bcfd": 6.585,
@@ -17,25 +17,25 @@
  },
  "new_runs": true,
  "runs": {
-  "ECMWF": "2026-12-19 18Z",
+  "ECMWF": "2026-12-20 00Z",
   "GFS": "2026-12-20 00Z",
-  "ICON": "2026-12-19 18Z",
+  "ICON": "2026-12-20 00Z",
   "EPS": "2026-12-19 18Z",
   "GEFS": "2026-12-20 00Z",
   "GEPS": "2026-12-20 00Z",
   "GEM": "",
   "NORMA": "ERA5 1996-2025"
  },
- "snapshot": "2026-12-20 07:00Z",
+ "snapshot": "2026-12-20 08:13Z",
  "dev_6_10": {
   "EPS": -2.7,
   "GEFS": -21.7,
-  "ECMWF": -7.1,
+  "ECMWF": -3.9,
   "GFS": -25.5
  },
  "ng_front": 3.571,
  "ng_front_at": "2026-12-18T21:59:59+00:00",
  "ng_contract": "NGF27",
  "cfd_roll_next": "2026-12-23",
- "finished": "2026-12-20T07:01:10.642773+00:00"
+ "finished": "2026-12-20T08:13:48.742223+00:00"
 }
