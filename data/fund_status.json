@@ -3,13 +3,13 @@
   "LNG: EIA NGWU: nie znaleziono daty tygodnia"
  ],
  "notes": [],
- "started": "2026-12-19T16:22:23.809881+00:00",
+ "started": "2026-12-23T21:46:00.483003+00:00",
  "cot": {
-  "report_date": "2026-12-16",
-  "mm_net": -238685,
-  "mm_net_change": 6257,
-  "percentile_3y": 3,
+  "report_date": "2026-12-21",
+  "mm_net": -211586,
+  "mm_net_change": 27099,
+  "percentile_3y": 5,
   "market": "NAT GAS NYME - NEW YORK MERCANTILE EXCHANGE"
  },
- "at": "2026-12-18T21:46:00.138977+00:00"
+ "at": "2026-12-23T21:46:01.422949+00:00"
 }
