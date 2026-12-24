@@ -3,9 +3,7 @@
  "ng_front_at": "2026-12-24T18:44:59+00:00",
  "ng_contract": "NGG27",
  "cfd_roll_next": "2027-01-22",
- "errors": [
-  "Henry Hub: 403 Client Error: Forbidden for url: https://www.eia.gov/dnav/ng/hist/rngwhhdD.htm"
- ],
- "started": "2026-12-24T19:00:44.222613+00:00",
- "at": "2026-12-24T19:01:08.802304+00:00"
+ "errors": [],
+ "started": "2026-12-24T19:01:47.536591+00:00",
+ "at": "2026-12-24T19:01:47.702770+00:00"
 }
