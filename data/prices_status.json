@@ -6,6 +6,6 @@
  "errors": [
   "Henry Hub: 403 Client Error: Forbidden for url: https://www.eia.gov/dnav/ng/hist/rngwhhdD.htm"
  ],
- "started": "2026-12-26T13:07:43.014886+00:00",
- "at": "2026-12-26T13:08:04.253214+00:00"
+ "started": "2026-12-26T15:01:11.060629+00:00",
+ "at": "2026-12-26T15:08:02.336297+00:00"
 }
