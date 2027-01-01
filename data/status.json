@@ -37,5 +37,12 @@
  "ng_front_at": "2026-12-31T21:59:39+00:00",
  "ng_contract": "NGG27",
  "cfd_roll_next": "2027-01-22",
- "finished": "2027-01-01T19:01:31.140901+00:00"
+ "finished": "2027-01-01T19:01:31.140901+00:00",
+ "last_error": {
+  "at": "2027-01-01T21:07:42.841368+00:00",
+  "errors": [
+   "odczyt pominięty, dane bez zmian: limit zapytań: https://api.open-meteo.com/v1/forecast?latitude=33.52,33.45,34.75,34.05,37.77,38",
+   "Henry Hub: 403 Client Error: Forbidden for url: https://www.eia.gov/dnav/ng/hist/rngwhhdD.htm"
+  ]
+ }
 }
